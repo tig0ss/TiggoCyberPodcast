@@ -15,6 +15,28 @@
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
     <item>
+      <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
+      <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
+
+Fontes:
+https://cyberpresso.com/blog/sophos-nemesiis-weaxor-sorry-ransomware
+https://tlpclear.fr/editions/2026-12-14/a/a-exchange-the-owa-xss-cve-2026-145693-still-has-no-final-fix?f=block
+https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/
+https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+https://news.risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/
+https://protect.computer/news/2026-12-13-cloudflare-1111-belgium-withdrawal/
+https://thelaymansecurity.com/stormbamboo-nepal-flood-sliver-phishing/
+https://ciberlatam.com/pt/noticias/brasil-reclamacoes-whitearmor-qilin</description>
+      <pubDate>Mon, 14 Dec 2026 11:00:24 +0000</pubDate>
+      <guid isPermaLink="false">8167867d-929f-483d-ad61-56350ad0813f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6f78da82-27fb-4bb9-aa65-7863913665a3.mp3" length="13978494" type="audio/mpeg"/>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
       <title>Tiggo Cyber - 13 de dezembro de 2026</title>
       <description>Tiggo resume as principais notícias de cibersegurança de 13 de dezembro de 2026: prazos do IIS e do FortiManager, chaves de IA vazadas na PostHog, agentes ofensivos ARTEX, impacto a clientes no HCP Terraform, casos no Brasil, companhias aéreas, Apache e ShadowWraith.</description>
       <pubDate>Sun, 13 Dec 2026 10:59:51 +0000</pubDate>
