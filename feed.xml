@@ -15,6 +15,30 @@
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
     <item>
+      <title>Tiggo Cyber - 15 de dezembro de 2026: Akira desarticulado, phishing selado pela Microsoft e cadeia de suprimentos comprometida</title>
+      <description>Resumo de 15 de dezembro de 2026: operação internacional desarticula infraestrutura do Akira e suspeito do Kazu é preso, falha SoftSeal no Microsoft 365 permitiu phishing como 101 marcas passando na autenticação, Popup Maker e Mailbird comprometidos na cadeia de suprimentos, worm AI Hulud mira agentes de IA de desenvolvedores, Mitel explorado sem correção definitiva e Vite exposto rouba credenciais, sessões de administrador de 238 FortiGates em servidor de ransomware, vazamento de folha da Deloitte e alegações não verificadas no Brasil com prejuízo estimado no Porto de Santos.
+
+Fontes:
+https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
+https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands
+https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/
+https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
+https://securecybervm.com/daily-threat-briefing-2026-12-15/
+https://tech-insider.org/fortigate-238-compromised-firewalls-contracon-ransomware-staging-server/
+https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
+https://www.breach.house/ransomware-victim/handsome-boy-hacking-club-municipality-of-salvador-QKE1oTmiBaQD
+https://www.breach.house/ransomware-victim/thegentlemen-vale-V6sWzgzT2lgg
+https://vessels.news/articles/santos-cyberattack-losses-top-brl-100-million-terminal-operators-say</description>
+      <pubDate>Tue, 15 Dec 2026 10:00:08 +0000</pubDate>
+      <guid isPermaLink="false">3b80c13c-d2f1-4c0e-942a-4fa3453e1e12</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2.mp3" length="16303460" type="audio/mpeg"/>
+      <itunes:duration>00:16:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
       <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
       <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
 
