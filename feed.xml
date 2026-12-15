@@ -1,19 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <title>Tiggo Cyber</title>
-    <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
     <description>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</description>
     <language>pt-BR</language>
-    <itunes:author>Tiggo</itunes:author>
-    <itunes:summary>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    <image><url>https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg</url><title>Tiggo Cyber</title><link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link></image>
-    <itunes:category text="Technology"/>
-    <itunes:owner><itunes:name>Tiggo</itunes:name></itunes:owner>
-    <podcast:locked>yes</podcast:locked>
-    <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
+    <atom:link href="https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+    <image>
+      <url>https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg</url>
+      <title>Tiggo Cyber</title>
+      <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
+    </image>
+    <item>
+      <title>Tiggo Cyber - 8 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 8 de dezembro de 2026: LG Energy Solution, Exchange zero-day, NGINX, TeamViewer, NHN Cloud, Nestlé e IA ofensiva.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-e951ef1d-2e67-408c-8818-7f1d7190094e.mp3" length="11365374" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-e951ef1d-2e67-408c-8818-7f1d7190094e</guid>
+      <pubDate>Sat, 12 Dec 2026 18:24:38 +0000</pubDate>
+      <itunes:duration>709</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 9 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 9 de dezembro de 2026: NemesIIS com PoC público, IIS2Bleed, Exchange zero-day com prazo da CISA, Fortra e Cobalt Strike, vazamento do Australia Post, SAP com falhas nota dez e IA ofensiva e defensiva.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d.mp3" length="12167550" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d</guid>
+      <pubDate>Sun, 13 Dec 2026 10:56:23 +0000</pubDate>
+      <itunes:duration>759</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 10 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 10 de dezembro de 2026: NemesIIS em exploração em massa, zero-day da Cisco, ClickBus, HashiCorp, Munich Re, CISA KEV e TURNTAG.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-04294f78-2e56-4897-913f-066b95e8d0f8.mp3" length="11440254" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-04294f78-2e56-4897-913f-066b95e8d0f8</guid>
+      <pubDate>Sun, 13 Dec 2026 10:56:26 +0000</pubDate>
+      <itunes:duration>713</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 11 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 11 de dezembro de 2026: segundo zero-day do IIS e escala do NemesIIS, borda em exploração com prazos de fim de semana, PLUME CASTLE, FortiGates expostos, IA contra seguro-desemprego nos EUA, FBI, Nestlé e Einstein.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5.mp3" length="14458686" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5</guid>
+      <pubDate>Sun, 13 Dec 2026 10:56:29 +0000</pubDate>
+      <itunes:duration>1203</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 12 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 12 de dezembro de 2026: Vite explorado para Havoc, prazos do IIS no fim de semana, falhas críticas no NetScaler, balanço do GitHub, orjson sem correção, governos e finanças fora do ar e risco de terceiros.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535.mp3" length="15847902" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535</guid>
+      <pubDate>Sun, 13 Dec 2026 10:56:32 +0000</pubDate>
+      <itunes:duration>1130</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 13 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 13 de dezembro de 2026: prazos do IIS e do FortiManager, chaves de IA vazadas na PostHog, agentes ofensivos ARTEX, impacto a clientes no HCP Terraform, casos no Brasil, companhias aéreas, Apache e ShadowWraith.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0.mp3" length="15496782" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0</guid>
+      <pubDate>Sun, 13 Dec 2026 10:59:53 +0000</pubDate>
+      <itunes:duration>1105</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
+      <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
+
+Fontes:
+https://cyberpresso.com/blog/sophos-nemesiis-weaxor-sorry-ransomware
+https://tlpclear.fr/editions/2026-12-14/a/a-exchange-the-owa-xss-cve-2026-145693-still-has-no-final-fix?f=block
+https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/
+https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+https://news.risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/
+https://protect.computer/news/2026-12-13-cloudflare-1111-belgium-withdrawal/
+https://thelaymansecurity.com/stormbamboo-nepal-flood-sliver-phishing/
+https://ciberlatam.com/pt/noticias/brasil-reclamacoes-whitearmor-qilin
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6f78da82-27fb-4bb9-aa65-7863913665a3.mp3" length="13978494" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-6f78da82-27fb-4bb9-aa65-7863913665a3</guid>
+      <pubDate>Mon, 14 Dec 2026 11:00:28 +0000</pubDate>
+      <itunes:duration>872</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+    </item>
     <item>
       <title>Tiggo Cyber - 15 de dezembro de 2026: Akira desarticulado, phishing selado pela Microsoft e cadeia de suprimentos comprometida</title>
       <description>Resumo de 15 de dezembro de 2026: operação internacional desarticula infraestrutura do Akira e suspeito do Kazu é preso, falha SoftSeal no Microsoft 365 permitiu phishing como 101 marcas passando na autenticação, Popup Maker e Mailbird comprometidos na cadeia de suprimentos, worm AI Hulud mira agentes de IA de desenvolvedores, Mitel explorado sem correção definitiva e Vite exposto rouba credenciais, sessões de administrador de 238 FortiGates em servidor de ransomware, vazamento de folha da Deloitte e alegações não verificadas no Brasil com prejuízo estimado no Porto de Santos.
@@ -29,102 +129,25 @@ https://tech-insider.org/fortigate-238-compromised-firewalls-contracon-ransomwar
 https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
 https://www.breach.house/ransomware-victim/handsome-boy-hacking-club-municipality-of-salvador-QKE1oTmiBaQD
 https://www.breach.house/ransomware-victim/thegentlemen-vale-V6sWzgzT2lgg
-https://vessels.news/articles/santos-cyberattack-losses-top-brl-100-million-terminal-operators-say</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:08 +0000</pubDate>
-      <guid isPermaLink="false">3b80c13c-d2f1-4c0e-942a-4fa3453e1e12</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2.mp3" length="16303460" type="audio/mpeg"/>
-      <itunes:duration>00:16:57</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
-      <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
+https://vessels.news/articles/santos-cyberattack-losses-top-brl-100-million-terminal-operators-say
 
-Fontes:
-https://cyberpresso.com/blog/sophos-nemesiis-weaxor-sorry-ransomware
-https://tlpclear.fr/editions/2026-12-14/a/a-exchange-the-owa-xss-cve-2026-145693-still-has-no-final-fix?f=block
-https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/
-https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
-https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
-https://news.risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/
-https://protect.computer/news/2026-12-13-cloudflare-1111-belgium-withdrawal/
-https://thelaymansecurity.com/stormbamboo-nepal-flood-sliver-phishing/
-https://ciberlatam.com/pt/noticias/brasil-reclamacoes-whitearmor-qilin</description>
-      <pubDate>Mon, 14 Dec 2026 11:00:24 +0000</pubDate>
-      <guid isPermaLink="false">8167867d-929f-483d-ad61-56350ad0813f</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6f78da82-27fb-4bb9-aa65-7863913665a3.mp3" length="13978494" type="audio/mpeg"/>
-      <itunes:duration>00:14:32</itunes:duration>
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2.mp3" length="16303460" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:11 +0000</pubDate>
+      <itunes:duration>1017</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
-    <item>
-      <title>Tiggo Cyber - 13 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 13 de dezembro de 2026: prazos do IIS e do FortiManager, chaves de IA vazadas na PostHog, agentes ofensivos ARTEX, impacto a clientes no HCP Terraform, casos no Brasil, companhias aéreas, Apache e ShadowWraith.</description>
-      <pubDate>Sun, 13 Dec 2026 10:59:51 +0000</pubDate>
-      <guid isPermaLink="false">7f2325aa-0238-43cf-ad85-9ebad2643e14</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0.mp3" length="15496782" type="audio/mpeg"/>
-      <itunes:duration>00:18:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 12 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 12 de dezembro de 2026: Vite explorado para Havoc, prazos do IIS no fim de semana, falhas críticas no NetScaler, balanço do GitHub, orjson sem correção, governos e finanças fora do ar e risco de terceiros.</description>
-      <pubDate>Sat, 12 Dec 2026 10:58:58 +0000</pubDate>
-      <guid isPermaLink="false">24d37790-eab8-4298-ac30-4088c4f999e5</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535.mp3" length="15847902" type="audio/mpeg"/>
-      <itunes:duration>00:18:50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 11 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 11 de dezembro de 2026: segundo zero-day do IIS e escala do NemesIIS, borda em exploração com prazos de fim de semana, PLUME CASTLE, FortiGates expostos, IA contra seguro-desemprego nos EUA, FBI, Nestlé e Einstein.</description>
-      <pubDate>Fri, 11 Dec 2026 10:59:35 +0000</pubDate>
-      <guid isPermaLink="false">f5ea9441-4005-4388-9f28-f7b3d6ead658</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5.mp3" length="14458686" type="audio/mpeg"/>
-      <itunes:duration>00:20:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 10 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 10 de dezembro de 2026: NemesIIS em exploração em massa, zero-day da Cisco, ClickBus, HashiCorp, Munich Re, CISA KEV e TURNTAG.</description>
-      <pubDate>Thu, 10 Dec 2026 10:59:18 +0000</pubDate>
-      <guid isPermaLink="false">4167586c-2904-496b-b50c-80539cfcf05f</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-04294f78-2e56-4897-913f-066b95e8d0f8.mp3" length="11440254" type="audio/mpeg"/>
-      <itunes:duration>00:11:53</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 9 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 9 de dezembro de 2026: NemesIIS com PoC público, IIS2Bleed, Exchange zero-day com prazo da CISA, Fortra e Cobalt Strike, vazamento do Australia Post, SAP com falhas nota dez e IA ofensiva e defensiva.</description>
-      <pubDate>Wed, 09 Dec 2026 10:59:32 +0000</pubDate>
-      <guid isPermaLink="false">506cddf3-1e4d-4f44-92b3-17a0e61dedf0</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d.mp3" length="12167550" type="audio/mpeg"/>
-      <itunes:duration>00:12:39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 8 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 8 de dezembro de 2026: LG Energy Solution, Exchange zero-day, NGINX, TeamViewer, NHN Cloud, Nestlé e IA ofensiva.</description>
-      <pubDate>Wed, 09 Dec 2026 01:04:13 +0000</pubDate>
-      <guid isPermaLink="false">35d7d422-d1c3-42d3-8c6f-a75b8e3f0613</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-e951ef1d-2e67-408c-8818-7f1d7190094e.mp3" length="11365374" type="audio/mpeg"/>
-      <itunes:duration>00:11:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
-    </item>
+    <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
+    <itunes:author>Tiggo</itunes:author>
+    <itunes:summary>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</itunes:summary>
+    <itunes:category text="Technology" />
+    <itunes:owner>
+      <itunes:name>Tiggo</itunes:name>
+    </itunes:owner>
+    <podcast:locked>yes</podcast:locked>
+    <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
   </channel>
 </rss>
