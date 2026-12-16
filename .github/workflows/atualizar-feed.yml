@@ -4,6 +4,8 @@ on:
   schedule:
     # Horários UTC. Episódio sai às 08:00 de São Paulo (11:00 UTC);
     # três tentativas ao longo da manhã cobrem atrasos de publicação.
+            - cron: "10 10 * * *"
+            - cron: "25 10 * * *"
             - cron: "40 10 * * *"
             - cron: "55 10 * * *"
             - cron: "20 11 * * *"
