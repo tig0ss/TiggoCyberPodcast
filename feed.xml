@@ -15,6 +15,29 @@
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
     <item>
+      <title>Tiggo Cyber - 17 de dezembro de 2026: Cisco nota dez explorado, FortiWeb com admin plantado e SAP sem senha</title>
+      <description>Resumo de 17 de dezembro de 2026: CISA adiciona 22 vulnerabilidades exploradas em um dia, com prazo até 19 de dezembro para 18 delas. Cisco ASA/FTD com falha nota 10 explorada desde novembro entrega root sem login, FortiWeb explorado planta contas de administrador que sobrevivem à atualização, SAP NetWeaver nota 10 permite forjar login SAML como usuário privilegiado, NemesIIS vira ransomware em 57 segundos, falha Dirty Wrap no Linux transforma usuário comum em root e pode escapar de contêiner, segredos da esteira da linguagem Julia são roubados e dados cadastrais de 530 chaves Pix são expostos no Ministério Público do Paraná.
+
+Fontes:
+https://quietlytic.com/news/cisa-kev-22-exploited-flaws-edge-devices-three-day-deadline/
+https://kyberkit.com/en/articles/cisco-asa-ftd-cve-2026-131524-vpn-rce-exploited
+https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+https://thevibingnews.com/pt-br/noticias/2026-12-16-fortinet-fortiweb-falha-critica-explorada/
+https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/
+https://naw.observer/d/652
+https://www.network-security-magazine.com/network-security/top-network-security-news/dirty-wrap-linux-ktls-cve-2026-145930-root-exploit/
+https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871
+https://skylancesecurity.com/pt/briefings/br-2026-12-16-mppr-pix-data-exposure</description>
+      <pubDate>Thu, 17 Dec 2026 10:01:47 +0000</pubDate>
+      <guid isPermaLink="false">b43d22d9-39cf-48cf-a4de-3de5b97db40b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-2b159aab-1fbb-41f9-b4e4-7df6c24f7b85.mp3" length="16254788" type="audio/mpeg"/>
+      <itunes:duration>00:19:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
       <title>Tiggo Cyber - 16 de dezembro de 2026: vCenter sem senha, dados da Gol expostos e Oracle de 24 anos</title>
       <description>Resumo de 16 de dezembro de 2026: CISA dá prazo até 18 de dezembro para vCenter e ONLYOFFICE explorados, Gol comunica acesso a CPF, passaporte e reservas com golpes usando dados reais, falha de 24 anos no Oracle Database, suposto agente de IA explorando NetScaler, kit Hostile Harbor assume contas do Microsoft 365 em segundos, Trend Micro atingida pelo NemesIIS e falha antiga do VMware Tools confirmada em ransomware.
 
