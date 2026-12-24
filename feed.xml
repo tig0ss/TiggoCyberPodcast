@@ -1,239 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Tiggo Cyber</title>
+    <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
     <description>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</description>
     <language>pt-BR</language>
+    <itunes:author>Tiggo</itunes:author>
+    <itunes:summary>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
-    <atom:link href="https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700" rel="self" type="application/rss+xml" />
-    <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-    <image>
-      <url>https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg</url>
-      <title>Tiggo Cyber</title>
-      <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
-    </image>
+    <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    <image><url>https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg</url><title>Tiggo Cyber</title><link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link></image>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>Tiggo</itunes:name></itunes:owner>
+    <podcast:locked>yes</podcast:locked>
+    <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
     <item>
-      <title>Tiggo Cyber - 8 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 8 de dezembro de 2026: LG Energy Solution, Exchange zero-day, NGINX, TeamViewer, NHN Cloud, Nestlé e IA ofensiva.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-e951ef1d-2e67-408c-8818-7f1d7190094e.mp3" length="11365374" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-e951ef1d-2e67-408c-8818-7f1d7190094e</guid>
-      <pubDate>Sat, 12 Dec 2026 18:24:38 +0000</pubDate>
-      <itunes:duration>709</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 9 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 9 de dezembro de 2026: NemesIIS com PoC público, IIS2Bleed, Exchange zero-day com prazo da CISA, Fortra e Cobalt Strike, vazamento do Australia Post, SAP com falhas nota dez e IA ofensiva e defensiva.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d.mp3" length="12167550" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d</guid>
-      <pubDate>Sun, 13 Dec 2026 10:56:23 +0000</pubDate>
-      <itunes:duration>759</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 10 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 10 de dezembro de 2026: NemesIIS em exploração em massa, zero-day da Cisco, ClickBus, HashiCorp, Munich Re, CISA KEV e TURNTAG.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-04294f78-2e56-4897-913f-066b95e8d0f8.mp3" length="11440254" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-04294f78-2e56-4897-913f-066b95e8d0f8</guid>
-      <pubDate>Sun, 13 Dec 2026 10:56:26 +0000</pubDate>
-      <itunes:duration>713</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 11 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 11 de dezembro de 2026: segundo zero-day do IIS e escala do NemesIIS, borda em exploração com prazos de fim de semana, PLUME CASTLE, FortiGates expostos, IA contra seguro-desemprego nos EUA, FBI, Nestlé e Einstein.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5.mp3" length="14458686" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5</guid>
-      <pubDate>Sun, 13 Dec 2026 10:56:29 +0000</pubDate>
-      <itunes:duration>1203</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 12 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 12 de dezembro de 2026: Vite explorado para Havoc, prazos do IIS no fim de semana, falhas críticas no NetScaler, balanço do GitHub, orjson sem correção, governos e finanças fora do ar e risco de terceiros.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535.mp3" length="15847902" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535</guid>
-      <pubDate>Sun, 13 Dec 2026 10:56:32 +0000</pubDate>
-      <itunes:duration>1130</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 13 de dezembro de 2026</title>
-      <description>Tiggo resume as principais notícias de cibersegurança de 13 de dezembro de 2026: prazos do IIS e do FortiManager, chaves de IA vazadas na PostHog, agentes ofensivos ARTEX, impacto a clientes no HCP Terraform, casos no Brasil, companhias aéreas, Apache e ShadowWraith.
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0.mp3" length="15496782" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0</guid>
-      <pubDate>Sun, 13 Dec 2026 10:59:53 +0000</pubDate>
-      <itunes:duration>1105</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
-      <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
+      <title>Tiggo Cyber - 24 de dezembro de 2026: Trellix explorado sem login, skimmer na DigiCert e ransomware na radioterapia da Unicamp</title>
+      <description>Na véspera de Natal, o Tiggo Cyber traz: Trellix HX explorado sem login antes da correção, ladrão de cartões no carrinho da DigiCert via serviço de tradução, fila crítica com IBM Verify Access, MongoDB Ops Manager e Grafana, ransomware que parou a radioterapia do Hospital da Mulher da Unicamp, vazamento de até 27,57 milhões de registros por fornecedor da Sompo no Japão e inteligência artificial ofensiva no sistema de benefícios do Kansas e em cinco sites de jogos.
 
 Fontes:
-https://cyberpresso.com/blog/sophos-nemesiis-weaxor-sorry-ransomware
-https://tlpclear.fr/editions/2026-12-14/a/a-exchange-the-owa-xss-cve-2026-145693-still-has-no-final-fix?f=block
-https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/
-https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
-https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
-https://news.risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/
-https://protect.computer/news/2026-12-13-cloudflare-1111-belgium-withdrawal/
-https://thelaymansecurity.com/stormbamboo-nepal-flood-sliver-phishing/
-https://ciberlatam.com/pt/noticias/brasil-reclamacoes-whitearmor-qilin
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6f78da82-27fb-4bb9-aa65-7863913665a3.mp3" length="13978494" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-6f78da82-27fb-4bb9-aa65-7863913665a3</guid>
-      <pubDate>Mon, 14 Dec 2026 11:00:28 +0000</pubDate>
-      <itunes:duration>872</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html
+https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+https://sansec.io/research/quickfetch-supply-chain-attacks
+https://kyberkit.com/en/articles/ibm-verify-access-cve-2026-17205-authentication-bypass
+https://secubrief.com/en/news/2026-12-24-overnight-mongodb-ops-manager-grafana-rce-australia-holiday-pause/
+https://guiadeti.com.br/noticias/ransomware-interrompe-equipamento-radioterapia-caism-restaurado-backups/
+https://breachnews.com/breaches/sompo-japan-says-vendor-breach-may-have-exposed-up-to-27-57-million-records/
+https://breachhistory.com/blog/kansas-department-of-labor-data-breach-december-2026
+https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</description>
+      <pubDate>Thu, 24 Dec 2026 10:02:04 +0000</pubDate>
+      <guid isPermaLink="false">96622bb9-e0fa-4119-8dcc-d77c42e8310a</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b70a527b-f8ce-40d0-874b-0aad9b83b889.mp3" length="16502372" type="audio/mpeg"/>
+      <itunes:duration>00:17:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 15 de dezembro de 2026: Akira desarticulado, phishing selado pela Microsoft e cadeia de suprimentos comprometida</title>
-      <description>Resumo de 15 de dezembro de 2026: operação internacional desarticula infraestrutura do Akira e suspeito do Kazu é preso, falha SoftSeal no Microsoft 365 permitiu phishing como 101 marcas passando na autenticação, Popup Maker e Mailbird comprometidos na cadeia de suprimentos, worm AI Hulud mira agentes de IA de desenvolvedores, Mitel explorado sem correção definitiva e Vite exposto rouba credenciais, sessões de administrador de 238 FortiGates em servidor de ransomware, vazamento de folha da Deloitte e alegações não verificadas no Brasil com prejuízo estimado no Porto de Santos.
+      <title>Tiggo Cyber - 23 de dezembro de 2026: W3C invadido pelo validador, Pix da Neon exposto e hospital no papel</title>
+      <description>Resumo de 23 de dezembro de 2026: o W3C confirma invasão de cerca de 32 horas explorando falha 9.8 no próprio validador de HTML, com hashes e e-mails copiados e reset geral de senhas; no Brasil, o Banco Central comunica a exposição de 471.843 chaves Pix da Neon e a ClickBus confirma ataque com nome, e-mail e CPF em parte dos casos, em plena semana de viagem; a versão 3.0.6 do PyMilvus, publicada pela conta de automação tomada do projeto, caçou chaves de nuvem e de IA por cerca de 30 minutos; Omaha confirma ransomware com roubo de dados, hospital na Flórida volta aos registros em papel e o Japão suspende formulários do portal nacional; Movable Type, Quantum CatDV e CAREL têm falhas exploradas pedindo correção e auditoria de contas, e agentes de backup do ConnectWise têm falha 9.8; e o Rhysida alega roubo de mais de 1 TB de uma cooperativa de crédito, enquanto seguradora suíça confirma roubo de dados com agentes de IA.
 
 Fontes:
-https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
-https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands
-https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/
-https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
-https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
-https://securecybervm.com/daily-threat-briefing-2026-12-15/
-https://tech-insider.org/fortigate-238-compromised-firewalls-contracon-ransomware-staging-server/
-https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
-https://www.breach.house/ransomware-victim/handsome-boy-hacking-club-municipality-of-salvador-QKE1oTmiBaQD
-https://www.breach.house/ransomware-victim/thegentlemen-vale-V6sWzgzT2lgg
-https://vessels.news/articles/santos-cyberattack-losses-top-brl-100-million-terminal-operators-say
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2.mp3" length="16303460" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2</guid>
-      <pubDate>Tue, 15 Dec 2026 10:00:11 +0000</pubDate>
-      <itunes:duration>1017</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://tinylab.dev/news/security/w3c-html-validator-breach-omaha-ransomware-iphone-servicenow/
+https://www.pryv.ai/guides/vazamento-de-dados-brasil-dezembro-2026
+https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-22-2026
+https://www.koffei.eu/news/2026/12/22/</description>
+      <pubDate>Wed, 23 Dec 2026 10:00:44 +0000</pubDate>
+      <guid isPermaLink="false">2bc8773b-86ea-4e47-9b6a-8e44a3a344ca</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6b1f28a0-56e5-4062-b81a-d6088d6dc355.mp3" length="14693348" type="audio/mpeg"/>
+      <itunes:duration>00:15:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 16 de dezembro de 2026: vCenter sem senha, dados da Gol expostos e Oracle de 24 anos</title>
-      <description>Resumo de 16 de dezembro de 2026: CISA dá prazo até 18 de dezembro para vCenter e ONLYOFFICE explorados, Gol comunica acesso a CPF, passaporte e reservas com golpes usando dados reais, falha de 24 anos no Oracle Database, suposto agente de IA explorando NetScaler, kit Hostile Harbor assume contas do Microsoft 365 em segundos, Trend Micro atingida pelo NemesIIS e falha antiga do VMware Tools confirmada em ransomware.
+      <title>Tiggo Cyber - 22 de dezembro de 2026: zero-day no iPhone, Ivanti fora do ar e skills falsas de IA</title>
+      <description>Resumo de 22 de dezembro de 2026: a Apple corrige no iOS e iPadOS 27.3.1 um zero-day do MobileBackup que pode ter sido explorado em ataque direcionado sofisticado; a Ivanti suspende o ITSM em nuvem após roubo de credenciais de integração de clientes, abusadas no Microsoft 365 na campanha Storm-3429, e a Click sai do ar com segredos de aplicativo abusados em 18 tenants; o NemesIIS soma mais de 26 milhões de tentativas bloqueadas e exige rotação das chaves de máquina mesmo após o patch; Drupal JSON:API explorado e SonicWall SMA1000 sob tentativas suspeitas pedem correção imediata; mais de 5 mil skills falsas para agentes de IA distribuem infostealer e PRs não aprovados executam código em pipelines de CI; Yazio expõe dados de 26,5 milhões de usuários e a Nestlé vaza diretório do Entra ID com mais de 1 milhão de e-mails; e a ANPD orienta relatórios de transparência de plataformas com prazo até 1º de março de 2027.
 
 Fontes:
-https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
-http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html
-https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/
-https://xint.io/blog/oracle24shell-remote-code-execution
-https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
-https://breachnews.com/cyber-attacks/hostile-harbor-phishing-kit-microsoft-365-account-takeover/
-https://breachnews.com/breaches/trend-micro-nemesiis-data-breach-partner-portal/
-https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-dad8b2b6-cd05-4837-9aa8-41270e373e30.mp3" length="16145252" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-dad8b2b6-cd05-4837-9aa8-41270e373e30</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:55 +0000</pubDate>
-      <itunes:duration>1007</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://forethreat.com/news/apple-ios-27-3-1-cve-2026-145459-dec-2026/
+https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
+https://threatfeed.cloudtrex.eu/article/2026-12-22-daily-brief-2026-12-22
+https://anonhaven.com/en/news/drupal-jsonapi-cve-2026-154269-exploited/
+https://launchkudos.com/news/agent-skills-malware-github-fake-fixes-checklist
+https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+https://compliance.amsterdam/news/20261222-major-data-breaches-at-yazio-nestl-and-eurostar-expose-millions-.html
+https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital</description>
+      <pubDate>Tue, 22 Dec 2026 10:01:39 +0000</pubDate>
+      <guid isPermaLink="false">75946a9a-3d20-4672-a1d7-772b1b9cd125</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0332366f-5bc6-439d-859d-0f2a9d32f926.mp3" length="16626020" type="audio/mpeg"/>
+      <itunes:duration>00:17:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 17 de dezembro de 2026: Cisco nota dez explorado, FortiWeb com admin plantado e SAP sem senha</title>
-      <description>Resumo de 17 de dezembro de 2026: CISA adiciona 22 vulnerabilidades exploradas em um dia, com prazo até 19 de dezembro para 18 delas. Cisco ASA/FTD com falha nota 10 explorada desde novembro entrega root sem login, FortiWeb explorado planta contas de administrador que sobrevivem à atualização, SAP NetWeaver nota 10 permite forjar login SAML como usuário privilegiado, NemesIIS vira ransomware em 57 segundos, falha Dirty Wrap no Linux transforma usuário comum em root e pode escapar de contêiner, segredos da esteira da linguagem Julia são roubados e dados cadastrais de 530 chaves Pix são expostos no Ministério Público do Paraná.
+      <title>Tiggo Cyber - 21 de dezembro de 2026: Mitel explorado em oito falhas, backdoor no FortiWeb e ransomware com Brasil em alta</title>
+      <description>Resumo de 21 de dezembro de 2026: a Mitel confirma exploração de oito falhas no MiCollab e no MiVoice, com prazo de correção vencendo hoje e risco de coleta de credenciais de domínio; no FortiWeb, contas de administrador plantadas por atacantes sobrevivem à atualização e já deram acesso a aplicação interna; duas falhas exploradas no plugin Acronis Backup para cPanel permitem escalação total em servidores de hospedagem, e o hotfix mais recente já superou o anterior; o Project Zero mostra que a falha crítica do kernel do Linux pode ser disparada sem Multipath TCP, em teste de laboratório; o Node.js 26 tem falha crítica no JSON.parse com execução de código demonstrada em condições específicas; a loja Konami Style pode ter exposto até 2,24 milhões de registros acumulados desde 2003; e as alegações de ransomware da semana somam 643 vítimas, com o Brasil em segundo lugar, com 28, segundo os sites dos próprios grupos, sem verificação independente.
 
 Fontes:
-https://quietlytic.com/news/cisa-kev-22-exploited-flaws-edge-devices-three-day-deadline/
-https://kyberkit.com/en/articles/cisco-asa-ftd-cve-2026-131524-vpn-rce-exploited
-https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
-https://thevibingnews.com/pt-br/noticias/2026-12-16-fortinet-fortiweb-falha-critica-explorada/
-https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
-https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/
-https://naw.observer/d/652
-https://www.network-security-magazine.com/network-security/top-network-security-news/dirty-wrap-linux-ktls-cve-2026-145930-root-exploit/
-https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871
-https://skylancesecurity.com/pt/briefings/br-2026-12-16-mppr-pix-data-exposure
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-2b159aab-1fbb-41f9-b4e4-7df6c24f7b85.mp3" length="16254788" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-2b159aab-1fbb-41f9-b4e4-7df6c24f7b85</guid>
-      <pubDate>Thu, 17 Dec 2026 10:01:49 +0000</pubDate>
-      <itunes:duration>1159</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+https://threat-brief.hellbenderlabs.com/posts/2026-12-20/
+https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+https://www.forethreat.com/news/konami-style-breach-dec-2026/
+https://orbitaley.com/news/weekly-threat-bulletin-14-21-december-2026-claimed-ransomware-victims-rise-to-yk3cc</description>
+      <pubDate>Mon, 21 Dec 2026 10:00:50 +0000</pubDate>
+      <guid isPermaLink="false">d196db62-d0cd-49a3-b354-27e4971e69ff</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-22c228b5-35e3-4c34-a236-f1d84a933c76.mp3" length="14255588" type="audio/mpeg"/>
+      <itunes:duration>00:14:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 18 de dezembro de 2026: Barracuda com root e logs apagados, Redis troca chave e alegação contra a Vale</title>
-      <description>Resumo de 18 de dezembro de 2026: Barracuda Email Security Gateway explorado sem login, com root, persistência e logs apagados; PingAM permite ganhar acesso elevado pelo cadastro aberto e Drupal JSON:API expõe dados restritos, ambos explorados e com prazo até 20 de dezembro; Microsoft confirma exploração do IIS2Bleed e patch sem rotação de chave não resolve; Redis conclui revisão sem software modificado, mas troca a chave de assinatura após roubo de credenciais e backups de 26 clientes; grupo The Gentlemen alega 1,1 TB da Vale sem confirmação da empresa; vazamento na Yotpo expõe dados de pedidos de clientes de lojas como Liverpool e Wimbledon; e golpe usa dados reais de passageiros para cobrar falsa taxa de embarque via WhatsApp e Pix.
-
-Fontes:
-https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
-http://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
-https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html
-https://kyberkit.com/en/articles/iis2bleed-http-sys-machinekey-leak-rce-iis-cve-2026-145705
-https://redis.io/blog/security-incident-redis-development-systems-122026/
-https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
-https://breachnews.com/ransomware/the-gentlemen-ransomware-vale-cemex-digital-realty-claims/
-https://forethreat.com/news/yotpo-breach-liverpool-fc-wimbledon-customer-data/
-https://www.kaspersky.com.br/about/press-releases/criminosos-usam-vazamento-de-dados-de-grande-companhia-aerea-para-cobrar-falsa-taxa-de-embarque-no-whatsapp
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-97c91339-7df8-4023-af74-e67348c9ae9b.mp3" length="15883748" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-97c91339-7df8-4023-af74-e67348c9ae9b</guid>
-      <pubDate>Fri, 18 Dec 2026 10:02:12 +0000</pubDate>
-      <itunes:duration>991</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
-    </item>
-    <item>
-      <title>Tiggo Cyber - 19 de dezembro de 2026: Mitel explorado em oito falhas, ransomware na energia polonesa e entrevista falsa na 1Password</title>
-      <description>Resumo de 19 de dezembro de 2026: Mitel confirma exploração de oito falhas no MiCollab e no MiVoice, com prazo até 21 de dezembro, e duas falhas exploradas no plugin de backup da Acronis para cPanel e WHM; ransomware contra a Orlen interrompe pagamentos e distribuição de combustível em quatro países, mas refinarias seguem em modo ilha, enquanto a Tauron investiga possível exposição de dados de clientes; a 1Password revela que o ataque de novembro começou com entrevista de emprego falsa e código sem revisão em produção por 24 minutos, sem evidência de acesso aos cofres; Quest Diagnostics notifica 2,45 milhões de pessoas por acesso a dados de exames e saúde; novo backdoor SUOMIRAT usa ClickFix e pode se propagar pela rede local; anúncio na dark web alega 120 milhões de registros do Nubank, sem verificação, e a empresa nega vazamento; e a Planejar expõe e-mails e senhas de portal de planejadores por ferramenta de fornecedor.
-
-Fontes:
-https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
-http://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
-https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
-https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
-https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
-https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
-https://www.tudocelular.com/seguranca/noticias/n269989/nubank-suposto-vazamento-120-milhoes-registros.html
-http://breachhistory.com/blog/planejar-data-breach-december-2026
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6c27f97f-da64-4c01-b050-b7a17b8269ab.mp3" length="15333140" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-6c27f97f-da64-4c01-b050-b7a17b8269ab</guid>
-      <pubDate>Sat, 19 Dec 2026 10:01:04 +0000</pubDate>
-      <itunes:duration>1093</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
       <title>Tiggo Cyber - 20 de dezembro de 2026: Exalate com tokens revogados, LiteLLM quase nota dez e correções falsas no GitHub</title>
@@ -250,89 +109,213 @@ https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
 https://hify.ai/radar/en/bavacai-claims-archive-leak-from-eldorado-do-sul-city-hall
 https://www.darkwiser.com/leaks/rensoftware-business-tax-identifiers
 https://www.lainyzine.com/pt-br/article/vazamentos-de-dados-brasil-2026-12-live/
-https://breachnews.com/breaches/hmrc-data-breach-8-5-million-ico-reprimand/
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-a3bae1e9-be6b-40db-a72e-4021de005b3d.mp3" length="14768660" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-a3bae1e9-be6b-40db-a72e-4021de005b3d</guid>
-      <pubDate>Sun, 20 Dec 2026 10:01:40 +0000</pubDate>
-      <itunes:duration>1053</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://breachnews.com/breaches/hmrc-data-breach-8-5-million-ico-reprimand/</description>
+      <pubDate>Sun, 20 Dec 2026 10:01:37 +0000</pubDate>
+      <guid isPermaLink="false">f75a4ee5-efb5-4c67-b467-a8f986204a9d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-a3bae1e9-be6b-40db-a72e-4021de005b3d.mp3" length="14768660" type="audio/mpeg"/>
+      <itunes:duration>00:17:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 21 de dezembro de 2026: Mitel explorado em oito falhas, backdoor no FortiWeb e ransomware com Brasil em alta</title>
-      <description>Resumo de 21 de dezembro de 2026: a Mitel confirma exploração de oito falhas no MiCollab e no MiVoice, com prazo de correção vencendo hoje e risco de coleta de credenciais de domínio; no FortiWeb, contas de administrador plantadas por atacantes sobrevivem à atualização e já deram acesso a aplicação interna; duas falhas exploradas no plugin Acronis Backup para cPanel permitem escalação total em servidores de hospedagem, e o hotfix mais recente já superou o anterior; o Project Zero mostra que a falha crítica do kernel do Linux pode ser disparada sem Multipath TCP, em teste de laboratório; o Node.js 26 tem falha crítica no JSON.parse com execução de código demonstrada em condições específicas; a loja Konami Style pode ter exposto até 2,24 milhões de registros acumulados desde 2003; e as alegações de ransomware da semana somam 643 vítimas, com o Brasil em segundo lugar, com 28, segundo os sites dos próprios grupos, sem verificação independente.
+      <title>Tiggo Cyber - 19 de dezembro de 2026: Mitel explorado em oito falhas, ransomware na energia polonesa e entrevista falsa na 1Password</title>
+      <description>Resumo de 19 de dezembro de 2026: Mitel confirma exploração de oito falhas no MiCollab e no MiVoice, com prazo até 21 de dezembro, e duas falhas exploradas no plugin de backup da Acronis para cPanel e WHM; ransomware contra a Orlen interrompe pagamentos e distribuição de combustível em quatro países, mas refinarias seguem em modo ilha, enquanto a Tauron investiga possível exposição de dados de clientes; a 1Password revela que o ataque de novembro começou com entrevista de emprego falsa e código sem revisão em produção por 24 minutos, sem evidência de acesso aos cofres; Quest Diagnostics notifica 2,45 milhões de pessoas por acesso a dados de exames e saúde; novo backdoor SUOMIRAT usa ClickFix e pode se propagar pela rede local; anúncio na dark web alega 120 milhões de registros do Nubank, sem verificação, e a empresa nega vazamento; e a Planejar expõe e-mails e senhas de portal de planejadores por ferramenta de fornecedor.
 
 Fontes:
-http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
-https://threat-brief.hellbenderlabs.com/posts/2026-12-20/
-https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
-https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
-https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
-https://www.forethreat.com/news/konami-style-breach-dec-2026/
-https://orbitaley.com/news/weekly-threat-bulletin-14-21-december-2026-claimed-ransomware-victims-rise-to-yk3cc
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-22c228b5-35e3-4c34-a236-f1d84a933c76.mp3" length="14255588" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-22c228b5-35e3-4c34-a236-f1d84a933c76</guid>
-      <pubDate>Mon, 21 Dec 2026 10:00:52 +0000</pubDate>
-      <itunes:duration>889</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+http://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
+https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
+https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+https://www.tudocelular.com/seguranca/noticias/n269989/nubank-suposto-vazamento-120-milhoes-registros.html
+http://breachhistory.com/blog/planejar-data-breach-december-2026</description>
+      <pubDate>Sat, 19 Dec 2026 10:01:01 +0000</pubDate>
+      <guid isPermaLink="false">858d9d2e-b1ed-4878-88e1-e7a4fe24ac8a</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6c27f97f-da64-4c01-b050-b7a17b8269ab.mp3" length="15333140" type="audio/mpeg"/>
+      <itunes:duration>00:18:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 22 de dezembro de 2026: zero-day no iPhone, Ivanti fora do ar e skills falsas de IA</title>
-      <description>Resumo de 22 de dezembro de 2026: a Apple corrige no iOS e iPadOS 27.3.1 um zero-day do MobileBackup que pode ter sido explorado em ataque direcionado sofisticado; a Ivanti suspende o ITSM em nuvem após roubo de credenciais de integração de clientes, abusadas no Microsoft 365 na campanha Storm-3429, e a Click sai do ar com segredos de aplicativo abusados em 18 tenants; o NemesIIS soma mais de 26 milhões de tentativas bloqueadas e exige rotação das chaves de máquina mesmo após o patch; Drupal JSON:API explorado e SonicWall SMA1000 sob tentativas suspeitas pedem correção imediata; mais de 5 mil skills falsas para agentes de IA distribuem infostealer e PRs não aprovados executam código em pipelines de CI; Yazio expõe dados de 26,5 milhões de usuários e a Nestlé vaza diretório do Entra ID com mais de 1 milhão de e-mails; e a ANPD orienta relatórios de transparência de plataformas com prazo até 1º de março de 2027.
+      <title>Tiggo Cyber - 18 de dezembro de 2026: Barracuda com root e logs apagados, Redis troca chave e alegação contra a Vale</title>
+      <description>Resumo de 18 de dezembro de 2026: Barracuda Email Security Gateway explorado sem login, com root, persistência e logs apagados; PingAM permite ganhar acesso elevado pelo cadastro aberto e Drupal JSON:API expõe dados restritos, ambos explorados e com prazo até 20 de dezembro; Microsoft confirma exploração do IIS2Bleed e patch sem rotação de chave não resolve; Redis conclui revisão sem software modificado, mas troca a chave de assinatura após roubo de credenciais e backups de 26 clientes; grupo The Gentlemen alega 1,1 TB da Vale sem confirmação da empresa; vazamento na Yotpo expõe dados de pedidos de clientes de lojas como Liverpool e Wimbledon; e golpe usa dados reais de passageiros para cobrar falsa taxa de embarque via WhatsApp e Pix.
 
 Fontes:
-https://forethreat.com/news/apple-ios-27-3-1-cve-2026-145459-dec-2026/
-https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
-https://threatfeed.cloudtrex.eu/article/2026-12-22-daily-brief-2026-12-22
-https://anonhaven.com/en/news/drupal-jsonapi-cve-2026-154269-exploited/
-https://launchkudos.com/news/agent-skills-malware-github-fake-fixes-checklist
-https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
-https://compliance.amsterdam/news/20261222-major-data-breaches-at-yazio-nestl-and-eurostar-expose-millions-.html
-https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0332366f-5bc6-439d-859d-0f2a9d32f926.mp3" length="16626020" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-0332366f-5bc6-439d-859d-0f2a9d32f926</guid>
-      <pubDate>Tue, 22 Dec 2026 10:01:42 +0000</pubDate>
-      <itunes:duration>1037</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
+http://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
+https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+https://kyberkit.com/en/articles/iis2bleed-http-sys-machinekey-leak-rce-iis-cve-2026-145705
+https://redis.io/blog/security-incident-redis-development-systems-122026/
+https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+https://breachnews.com/ransomware/the-gentlemen-ransomware-vale-cemex-digital-realty-claims/
+https://forethreat.com/news/yotpo-breach-liverpool-fc-wimbledon-customer-data/
+https://www.kaspersky.com.br/about/press-releases/criminosos-usam-vazamento-de-dados-de-grande-companhia-aerea-para-cobrar-falsa-taxa-de-embarque-no-whatsapp</description>
+      <pubDate>Fri, 18 Dec 2026 10:02:08 +0000</pubDate>
+      <guid isPermaLink="false">300bd221-c61a-4cb7-8c82-c12a8693eebf</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-97c91339-7df8-4023-af74-e67348c9ae9b.mp3" length="15883748" type="audio/mpeg"/>
+      <itunes:duration>00:16:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
     <item>
-      <title>Tiggo Cyber - 23 de dezembro de 2026: W3C invadido pelo validador, Pix da Neon exposto e hospital no papel</title>
-      <description>Resumo de 23 de dezembro de 2026: o W3C confirma invasão de cerca de 32 horas explorando falha 9.8 no próprio validador de HTML, com hashes e e-mails copiados e reset geral de senhas; no Brasil, o Banco Central comunica a exposição de 471.843 chaves Pix da Neon e a ClickBus confirma ataque com nome, e-mail e CPF em parte dos casos, em plena semana de viagem; a versão 3.0.6 do PyMilvus, publicada pela conta de automação tomada do projeto, caçou chaves de nuvem e de IA por cerca de 30 minutos; Omaha confirma ransomware com roubo de dados, hospital na Flórida volta aos registros em papel e o Japão suspende formulários do portal nacional; Movable Type, Quantum CatDV e CAREL têm falhas exploradas pedindo correção e auditoria de contas, e agentes de backup do ConnectWise têm falha 9.8; e o Rhysida alega roubo de mais de 1 TB de uma cooperativa de crédito, enquanto seguradora suíça confirma roubo de dados com agentes de IA.
+      <title>Tiggo Cyber - 17 de dezembro de 2026: Cisco nota dez explorado, FortiWeb com admin plantado e SAP sem senha</title>
+      <description>Resumo de 17 de dezembro de 2026: CISA adiciona 22 vulnerabilidades exploradas em um dia, com prazo até 19 de dezembro para 18 delas. Cisco ASA/FTD com falha nota 10 explorada desde novembro entrega root sem login, FortiWeb explorado planta contas de administrador que sobrevivem à atualização, SAP NetWeaver nota 10 permite forjar login SAML como usuário privilegiado, NemesIIS vira ransomware em 57 segundos, falha Dirty Wrap no Linux transforma usuário comum em root e pode escapar de contêiner, segredos da esteira da linguagem Julia são roubados e dados cadastrais de 530 chaves Pix são expostos no Ministério Público do Paraná.
 
 Fontes:
-https://tinylab.dev/news/security/w3c-html-validator-breach-omaha-ransomware-iphone-servicenow/
-https://www.pryv.ai/guides/vazamento-de-dados-brasil-dezembro-2026
-https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-december-22-2026
-https://www.koffei.eu/news/2026/12/22/
-
-AI Generated</description>
-      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6b1f28a0-56e5-4062-b81a-d6088d6dc355.mp3" length="14693348" type="audio/mpeg" />
-      <guid isPermaLink="false">ep-6b1f28a0-56e5-4062-b81a-d6088d6dc355</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:47 +0000</pubDate>
-      <itunes:duration>917</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg" />
+https://quietlytic.com/news/cisa-kev-22-exploited-flaws-edge-devices-three-day-deadline/
+https://kyberkit.com/en/articles/cisco-asa-ftd-cve-2026-131524-vpn-rce-exploited
+https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+https://thevibingnews.com/pt-br/noticias/2026-12-16-fortinet-fortiweb-falha-critica-explorada/
+https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/
+https://naw.observer/d/652
+https://www.network-security-magazine.com/network-security/top-network-security-news/dirty-wrap-linux-ktls-cve-2026-145930-root-exploit/
+https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871
+https://skylancesecurity.com/pt/briefings/br-2026-12-16-mppr-pix-data-exposure</description>
+      <pubDate>Thu, 17 Dec 2026 10:01:47 +0000</pubDate>
+      <guid isPermaLink="false">b43d22d9-39cf-48cf-a4de-3de5b97db40b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-2b159aab-1fbb-41f9-b4e4-7df6c24f7b85.mp3" length="16254788" type="audio/mpeg"/>
+      <itunes:duration>00:19:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
     </item>
-    <link>https://muse.ai/podcasts/feed/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700</link>
-    <itunes:author>Tiggo</itunes:author>
-    <itunes:summary>Mini podcast diário de cibersegurança, em português, com as principais notícias e destaques nacionais e internacionais para gestores de segurança da informação.</itunes:summary>
-    <itunes:category text="Technology" />
-    <itunes:owner>
-      <itunes:name>Tiggo</itunes:name>
-    </itunes:owner>
-    <podcast:locked>yes</podcast:locked>
-    <podcast:guid>65aba0fb-cf29-481d-9479-b404534a5700</podcast:guid>
+    <item>
+      <title>Tiggo Cyber - 16 de dezembro de 2026: vCenter sem senha, dados da Gol expostos e Oracle de 24 anos</title>
+      <description>Resumo de 16 de dezembro de 2026: CISA dá prazo até 18 de dezembro para vCenter e ONLYOFFICE explorados, Gol comunica acesso a CPF, passaporte e reservas com golpes usando dados reais, falha de 24 anos no Oracle Database, suposto agente de IA explorando NetScaler, kit Hostile Harbor assume contas do Microsoft 365 em segundos, Trend Micro atingida pelo NemesIIS e falha antiga do VMware Tools confirmada em ransomware.
+
+Fontes:
+https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html
+https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/
+https://xint.io/blog/oracle24shell-remote-code-execution
+https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+https://breachnews.com/cyber-attacks/hostile-harbor-phishing-kit-microsoft-365-account-takeover/
+https://breachnews.com/breaches/trend-micro-nemesiis-data-breach-partner-portal/
+https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</description>
+      <pubDate>Wed, 16 Dec 2026 10:00:51 +0000</pubDate>
+      <guid isPermaLink="false">1c9b1a2c-aab1-4e53-9aa8-e9fadf92558d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-dad8b2b6-cd05-4837-9aa8-41270e373e30.mp3" length="16145252" type="audio/mpeg"/>
+      <itunes:duration>00:16:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 15 de dezembro de 2026: Akira desarticulado, phishing selado pela Microsoft e cadeia de suprimentos comprometida</title>
+      <description>Resumo de 15 de dezembro de 2026: operação internacional desarticula infraestrutura do Akira e suspeito do Kazu é preso, falha SoftSeal no Microsoft 365 permitiu phishing como 101 marcas passando na autenticação, Popup Maker e Mailbird comprometidos na cadeia de suprimentos, worm AI Hulud mira agentes de IA de desenvolvedores, Mitel explorado sem correção definitiva e Vite exposto rouba credenciais, sessões de administrador de 238 FortiGates em servidor de ransomware, vazamento de folha da Deloitte e alegações não verificadas no Brasil com prejuízo estimado no Porto de Santos.
+
+Fontes:
+https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
+https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands
+https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/
+https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
+https://securecybervm.com/daily-threat-briefing-2026-12-15/
+https://tech-insider.org/fortigate-238-compromised-firewalls-contracon-ransomware-staging-server/
+https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
+https://www.breach.house/ransomware-victim/handsome-boy-hacking-club-municipality-of-salvador-QKE1oTmiBaQD
+https://www.breach.house/ransomware-victim/thegentlemen-vale-V6sWzgzT2lgg
+https://vessels.news/articles/santos-cyberattack-losses-top-brl-100-million-terminal-operators-say</description>
+      <pubDate>Tue, 15 Dec 2026 10:00:08 +0000</pubDate>
+      <guid isPermaLink="false">3b80c13c-d2f1-4c0e-942a-4fa3453e1e12</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-b3779e94-8ac4-4157-a6cf-adf8c8230ba2.mp3" length="16303460" type="audio/mpeg"/>
+      <itunes:duration>00:16:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 14 de dezembro de 2026: NemesIIS vira ransomware, prazo do Vite e dados de pacientes publicados</title>
+      <description>Resumo de 14 de dezembro de 2026: NemesIIS alimenta mais de uma operação de ransomware e patch sem reboot não protege, prazo do Vite vence hoje com FortiManager vencido e Exchange ainda sem correção definitiva, dados de pacientes da Monash IVF publicados apesar de liminar, falha de assinatura da Ledger exige mover fundos, vazamento do EVE Online liga personagens a identidades reais, modems inutilizados por zero-day na Holanda, saída do DNS público da Cloudflare na Bélgica, espionagem com isca humanitária e alegações não verificadas no Brasil.
+
+Fontes:
+https://cyberpresso.com/blog/sophos-nemesiis-weaxor-sorry-ransomware
+https://tlpclear.fr/editions/2026-12-14/a/a-exchange-the-owa-xss-cve-2026-145693-still-has-no-final-fix?f=block
+https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/
+https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+https://news.risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/
+https://protect.computer/news/2026-12-13-cloudflare-1111-belgium-withdrawal/
+https://thelaymansecurity.com/stormbamboo-nepal-flood-sliver-phishing/
+https://ciberlatam.com/pt/noticias/brasil-reclamacoes-whitearmor-qilin</description>
+      <pubDate>Mon, 14 Dec 2026 11:00:24 +0000</pubDate>
+      <guid isPermaLink="false">8167867d-929f-483d-ad61-56350ad0813f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-6f78da82-27fb-4bb9-aa65-7863913665a3.mp3" length="13978494" type="audio/mpeg"/>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 13 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 13 de dezembro de 2026: prazos do IIS e do FortiManager, chaves de IA vazadas na PostHog, agentes ofensivos ARTEX, impacto a clientes no HCP Terraform, casos no Brasil, companhias aéreas, Apache e ShadowWraith.</description>
+      <pubDate>Sun, 13 Dec 2026 10:59:51 +0000</pubDate>
+      <guid isPermaLink="false">7f2325aa-0238-43cf-ad85-9ebad2643e14</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-8a3e8734-68b3-441e-a45b-493b7d66d9f0.mp3" length="15496782" type="audio/mpeg"/>
+      <itunes:duration>00:18:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 12 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 12 de dezembro de 2026: Vite explorado para Havoc, prazos do IIS no fim de semana, falhas críticas no NetScaler, balanço do GitHub, orjson sem correção, governos e finanças fora do ar e risco de terceiros.</description>
+      <pubDate>Sat, 12 Dec 2026 10:58:58 +0000</pubDate>
+      <guid isPermaLink="false">24d37790-eab8-4298-ac30-4088c4f999e5</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-26fa5ac5-df48-42c0-b9ce-af0d67d2e535.mp3" length="15847902" type="audio/mpeg"/>
+      <itunes:duration>00:18:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 11 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 11 de dezembro de 2026: segundo zero-day do IIS e escala do NemesIIS, borda em exploração com prazos de fim de semana, PLUME CASTLE, FortiGates expostos, IA contra seguro-desemprego nos EUA, FBI, Nestlé e Einstein.</description>
+      <pubDate>Fri, 11 Dec 2026 10:59:35 +0000</pubDate>
+      <guid isPermaLink="false">f5ea9441-4005-4388-9f28-f7b3d6ead658</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-c7ef9483-559a-4fa2-a140-bddcb8736ea5.mp3" length="14458686" type="audio/mpeg"/>
+      <itunes:duration>00:20:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 10 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 10 de dezembro de 2026: NemesIIS em exploração em massa, zero-day da Cisco, ClickBus, HashiCorp, Munich Re, CISA KEV e TURNTAG.</description>
+      <pubDate>Thu, 10 Dec 2026 10:59:18 +0000</pubDate>
+      <guid isPermaLink="false">4167586c-2904-496b-b50c-80539cfcf05f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-04294f78-2e56-4897-913f-066b95e8d0f8.mp3" length="11440254" type="audio/mpeg"/>
+      <itunes:duration>00:11:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 9 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 9 de dezembro de 2026: NemesIIS com PoC público, IIS2Bleed, Exchange zero-day com prazo da CISA, Fortra e Cobalt Strike, vazamento do Australia Post, SAP com falhas nota dez e IA ofensiva e defensiva.</description>
+      <pubDate>Wed, 09 Dec 2026 10:59:32 +0000</pubDate>
+      <guid isPermaLink="false">506cddf3-1e4d-4f44-92b3-17a0e61dedf0</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-0ca57b4d-65ef-41ea-96fe-97401cb6bc4d.mp3" length="12167550" type="audio/mpeg"/>
+      <itunes:duration>00:12:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
+    <item>
+      <title>Tiggo Cyber - 8 de dezembro de 2026</title>
+      <description>Tiggo resume as principais notícias de cibersegurança de 8 de dezembro de 2026: LG Energy Solution, Exchange zero-day, NGINX, TeamViewer, NHN Cloud, Nestlé e IA ofensiva.</description>
+      <pubDate>Wed, 09 Dec 2026 01:04:13 +0000</pubDate>
+      <guid isPermaLink="false">35d7d422-d1c3-42d3-8c6f-a75b8e3f0613</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1406752695863140/65aba0fb-cf29-481d-9479-b404534a5700/ep-e951ef1d-2e67-408c-8818-7f1d7190094e.mp3" length="11365374" type="audio/mpeg"/>
+      <itunes:duration>00:11:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Tiggo</itunes:author>
+      <itunes:image href="https://raw.githubusercontent.com/tig0ss/TiggoCyberPodcast/main/capa.jpg"/>
+    </item>
   </channel>
 </rss>
