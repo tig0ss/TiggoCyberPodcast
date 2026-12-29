@@ -6,9 +6,23 @@ O projeto nasceu com o objetivo de demonstrar, na prática, como agentes de inte
 
 ## 🎙️ Sobre o podcast
 
-Novos episódios são produzidos diariamente às **7h**, no horário de Brasília, incluindo finais de semana e feriados, para estarem disponíveis para consumo às **8h**. A duração aproximada é de 10 a 20 minutos.
+Novos episódios são produzidos diariamente às **7h**, no horário de Brasília, incluindo finais de semana e feriados, para estarem disponíveis para consumo às **8h**. Desde **29 de dezembro de 2026**, o programa segue um novo formato editorial, com duração de **20 a 25 minutos** por episódio, já incluindo abertura, vinhetas e encerramento.
 
-Os principais temas abordados são:
+O objetivo é manter profundidade prática para profissionais de cibersegurança e segurança da informação, traduzindo termos muito técnicos de forma natural e destacando o impacto de negócio, o risco operacional e as decisões relevantes para gestores e executivos, incluindo público C-level.
+
+### Quadros do programa
+
+- **Cyber News (diário):** notícias e incidentes de cibersegurança no Brasil e no mundo. Cada item apresenta o que aconteceu, por que importa, qual é o impacto para o negócio e o que priorizar na prática.
+- **Cyber Flash (quando há destaque):** novidades relevantes de cibersegurança, como lançamentos, novas tecnologias, pesquisas, atualizações de mercado e tendências. O quadro só entra quando há uma novidade realmente relevante, sem forçar pauta.
+- **Cyber Drops (às quintas-feiras):** pílula rápida de conhecimento sobre uma disciplina de cibersegurança ou segurança da informação, com conceitos essenciais, boas práticas, métricas e decisões para gestores, além de incentivo ao aprofundamento no tema. As pautas seguem primeiro uma lista inicial de sugestões do criador; depois dela, novas sugestões são apresentadas às quartas-feiras para escolha, e, se não houver escolha até às 22h, o agente seleciona a pauta mais relevante para a quinta-feira.
+
+Nos dias em que há Cyber Flash e/ou Cyber Drops, o Cyber News é enxugado para manter o episódio dentro do limite de duração e preservar o ritmo ágil.
+
+### Identidade sonora
+
+O programa tem tema de abertura e encerramento e vinheta curta de transição antes de cada quadro, anunciando a entrada do Cyber News, do Cyber Flash e, às quintas-feiras, do Cyber Drops. As faixas foram selecionadas pelo criador no [Pixabay](https://pixabay.com/music/) — abertura de Tunetank e vinhetas de blocos e encerramento de BreakzStudios — e são mixadas ao episódio final como parte da obra, sem distribuição isolada das faixas. O crédito é opcional pela licença do Pixabay e fica registrado aqui por transparência.
+
+Os principais temas abordados no Cyber News são:
 
 - Vulnerabilidades críticas e zero-days.
 - Vulnerabilidades com exploração ativa.
@@ -52,8 +66,10 @@ O Muse atua como componente central da arquitetura, sendo responsável por:
 - Pesquisa de notícias das últimas 24 horas.
 - Curadoria e consolidação das informações.
 - Controle histórico para evitar repetição de notícias.
-- Geração de roteiros.
-- Síntese de voz em português brasileiro.
+- Geração de roteiros por quadro (Cyber News, Cyber Flash e Cyber Drops).
+- Curadoria das pautas do Cyber Drops, incluindo sugestões às quartas-feiras após a lista inicial do criador.
+- Síntese de voz em português brasileiro, por bloco.
+- Mixagem da identidade sonora: abertura, vinhetas de transição e encerramento, com normalização de volume.
 - Armazenamento dos arquivos originais.
 - Orquestração das integrações.
 - Tratamento de falhas e novas tentativas.
@@ -116,16 +132,17 @@ A solução também utiliza integrações nativas para disponibilizar cópias pr
 A rotina automatizada segue as seguintes etapas:
 
 1. Disparo da tarefa agendada às 7h (horário de Brasília).
-2. Pesquisa de notícias de cibersegurança das últimas 24 horas.
+2. Pesquisa de notícias de cibersegurança das últimas 24 horas e da possível novidade do Cyber Flash. Às quintas-feiras, definição do tema do Cyber Drops a partir da fila de pautas.
 3. Curadoria e verificação do histórico para evitar repetições.
-4. Geração do roteiro, com título-resumo e descrição com fontes.
-5. Síntese de voz e produção do MP3.
-6. Armazenamento dos arquivos originais.
-7. Publicação na infraestrutura de podcasts do Muse (áudio + feed nativo).
-8. Distribuição privada via Spotify, com a capa oficial do programa.
-9. Backup do MP3 na pasta privada do Google Drive.
-10. Comunicação dos resultados via WhatsApp, com resumo e fontes.
-11. Nos aplicativos da equipe, o feed do Cloudflare Worker já reflete o episódio novo automaticamente — nenhuma etapa manual de atualização.
+4. Geração dos roteiros por quadro, com título-resumo e descrição com fontes.
+5. Síntese de voz de cada bloco em português brasileiro.
+6. Mixagem do MP3 final com abertura, vinhetas de transição e encerramento, seguida de verificação de duração e volume.
+7. Armazenamento dos arquivos originais.
+8. Publicação na infraestrutura de podcasts do Muse (áudio + feed nativo) e conferência do episódio no feed que a equipe realmente assina.
+9. Distribuição privada via Spotify, com a capa oficial do programa.
+10. Backup do MP3 final na pasta privada do Google Drive.
+11. Comunicação dos resultados via WhatsApp, com resumo por quadro e fontes.
+12. Nos aplicativos da equipe, o feed do Cloudflare Worker já reflete o episódio novo automaticamente — nenhuma etapa manual de atualização.
 
 Em caso de falhas transitórias, a rotina contempla novas tentativas, verificação do catálogo para evitar duplicidades e comunicação honesta de eventuais falhas parciais.
 
@@ -139,6 +156,10 @@ A camada de interoperabilidade passou por três gerações, e registrá-las faz 
 
 A lição registrada: quando uma etapa agendada é o ponto frágil, às vezes a melhor engenharia não é agendar com mais insistência, e sim redesenhar o fluxo para que a etapa deixe de existir.
 
+### Evolução editorial: novo formato em quadros (desde 29/12/2026)
+
+Depois de um episódio de teste privado, avaliado e aprovado pelo criador, o programa foi reestruturado em quadros — Cyber News diário, Cyber Flash quando há novidade de destaque e Cyber Drops às quintas-feiras — com duração de 20 a 25 minutos, identidade sonora própria e linguagem pensada tanto para profissionais técnicos quanto para executivos. A estreia do novo formato inclui uma breve explicação da reestruturação para os ouvintes.
+
 ## 🛠️ Stack tecnológica
 
 | Tecnologia | Responsabilidade |
@@ -147,6 +168,8 @@ A lição registrada: quando uma etapa agendada é o ponto frágil, às vezes a 
 | Muse Cloud Environment | Execução e armazenamento privado |
 | Muse Web Search | Pesquisa de notícias |
 | Muse Text-to-Speech | Síntese de voz |
+| FFmpeg | Mixagem de abertura, vinhetas e encerramento e normalização de volume |
+| Pixabay Music | Faixas da identidade sonora selecionadas pelo criador |
 | Muse Podcast Hosting | Hospedagem pública dos MP3 e feed nativo |
 | Cloudflare Workers | Feed RSS corrigido ao vivo (`worker.js`) |
 | JavaScript | Código do Worker |
