@@ -83,7 +83,7 @@ Cada episódio recebe uma URL pública individual no domínio `muse.ai/podcasts/
 
 Os arquivos originais, roteiros e registros dos tópicos também são mantidos no ambiente computacional privado do agente.
 
-### 3. Cloudflare Workers — Feed corrigido "ao vivo" (camada atual de distribuição)
+### 3. Cloudflare Workers + R2 — Feed ao vivo e áudio com vinhetas (camada atual de distribuição)
 
 Desde 27 de dezembro de 2026, a distribuição do feed é feita por um [Cloudflare Worker](https://workers.cloudflare.com/) gratuito, cujo código está neste repositório em [`worker.js`](worker.js).
 
@@ -92,9 +92,12 @@ Em vez de um arquivo `feed.xml` que alguém precisa atualizar todos os dias, o W
 1. O aplicativo de podcast pede o feed no endereço do Worker.
 2. O Worker busca o feed RSS nativo do Muse naquele instante.
 3. Aplica as correções de metadados: título, descrição, idioma, autor, categoria `Technology`, capa, `explicit`, proprietário (`owner`), `podcast:locked` e `podcast:guid` no canal; capa, autor e `explicit` em cada episódio.
-4. Devolve o XML corrigido, sem tocar em títulos, descrições, identificadores ou áudios dos episódios.
+4. Para episódios que têm versão mixada com vinhetas, troca o endereço do áudio (`enclosure`), o tamanho e a duração pelos do arquivo mixado, sem mudar o identificador do episódio (GUID).
+5. Devolve o XML corrigido, sem tocar em títulos, descrições ou identificadores dos episódios.
 
-Como não existe arquivo para atualizar, não há agendador para atrasar, token para guardar nem aprovação diária: o episódio aparece no feed assim que é publicado, às 7h.
+Como não existe arquivo de feed para atualizar, não há agendador para atrasar nem aprovação diária: o episódio aparece no feed assim que é publicado, às 7h.
+
+Desde 29 de dezembro de 2026, o mesmo Worker também entrega o áudio final com abertura, vinhetas e encerramento. O publicador RSS do Muse só aceita áudio gerado integralmente pela ferramenta, então a versão só de voz é publicada como base do episódio (título, descrição, data e GUID) e o MP3 mixado fica em um bucket privado do [Cloudflare R2](https://developers.cloudflare.com/r2/), acessível somente pelo Worker. Um manifesto no bucket liga cada GUID ao seu arquivo mixado; o Worker serve esse áudio em `/audio/<arquivo>.mp3`, com suporte a avançar e voltar nos aplicativos. A rotina diária envia o MP3 mixado e atualiza o manifesto por uma rota de upload do próprio Worker, protegida por segredo. Se esse envio falhar em algum dia, o feed mantém automaticamente a versão só de voz, sem perder o episódio.
 
 Detalhes de implementação:
 
@@ -102,7 +105,7 @@ Detalhes de implementação:
 - Cache curto (60 segundos) na borda e no cliente, para equilibrar atualização rápida e economia de requisições.
 - Se o feed de origem estiver indisponível, o Worker responde `502` em vez de entregar um feed quebrado.
 - A capa do podcast continua hospedada neste repositório (`capa.jpg`); o Worker apenas aponta para ela.
-- Plano gratuito do Cloudflare Workers (100 mil requisições/dia), muito acima do uso de um feed de equipe. Sem cartão e sem custo.
+- Planos gratuitos do Cloudflare Workers (100 mil requisições/dia) e do R2 (10 GB de armazenamento e milhões de operações por mês), muito acima do uso de um feed de equipe; o custo esperado é zero.
 
 ### 4. GitHub — Repositório do projeto, capa e feed legado
 
@@ -115,7 +118,7 @@ Este repositório público concentra a documentação, o código e os ativos do 
 - `feed.xml` — feed RSS da geração anterior, mantido como reserva durante a transição.
 - `capa.jpg` — identidade visual do podcast (lobo cinza mesclado em escudo), referenciada pelo feed atual.
 
-O GitHub não hospeda os arquivos de áudio. Os aplicativos consultam o RSS e recuperam os MP3 diretamente da infraestrutura de hospedagem do Muse.
+O GitHub não hospeda os arquivos de áudio. Os aplicativos consultam o RSS e recuperam os MP3 mixados do bucket privado no Cloudflare R2, servidos pelo Worker; episódios antigos sem versão mixada continuam na infraestrutura de hospedagem do Muse.
 
 ### 5. Backup dos episódios — Google Drive
 
@@ -138,7 +141,7 @@ A rotina automatizada segue as seguintes etapas:
 5. Síntese de voz de cada bloco em português brasileiro.
 6. Mixagem do MP3 final com abertura, vinhetas de transição e encerramento, seguida de verificação de duração e volume.
 7. Armazenamento dos arquivos originais.
-8. Publicação na infraestrutura de podcasts do Muse (áudio + feed nativo) e conferência do episódio no feed que a equipe realmente assina.
+8. Publicação da versão só de voz na infraestrutura de podcasts do Muse como base do episódio, envio do MP3 mixado ao bucket privado no Cloudflare R2, atualização do manifesto que liga o episódio ao áudio com vinhetas e conferência do episódio no feed que a equipe realmente assina.
 9. Distribuição privada via Spotify, com a capa oficial do programa.
 10. Backup do MP3 final na pasta privada do Google Drive.
 11. Comunicação dos resultados via WhatsApp, com resumo por quadro e fontes.
@@ -153,6 +156,7 @@ A camada de interoperabilidade passou por três gerações, e registrá-las faz 
 1. **Feed espelho gerado por Python (13/12/2026).** O feed nativo do Muse era recusado pelo YouTube Music por falta de metadados (autor, categoria) e capa grande demais. A primeira solução foi um script Python (`atualizar_feed.py`, neste repositório) que lia o feed nativo e regenerava um `feed.xml` corrigido, publicado neste repositório. Funcionou, mas cada atualização via conector do GitHub exigia aprovação manual do criador.
 2. **Automação com GitHub Actions (14–27/12/2026).** Para eliminar a aprovação diária, o script passou a rodar dentro do próprio GitHub, via workflow agendado (`.github/workflows/atualizar-feed.yml`), várias vezes a cada manhã. Na prática, o agendador do GitHub em repositório gratuito disparava com atrasos de horas ou fora de horário: o episódio das 7h não chegava ao feed da equipe até as 8h em **treze manhãs consecutivas** (15 a 27/12/2026), exigindo atualizações manuais e conferências de segurança diárias. O código e as permissões estavam corretos; o problema era o relógio da plataforma.
 3. **Feed ao vivo com Cloudflare Workers (desde 27/12/2026).** Em vez de insistir em agendar melhor uma tarefa de atualização, a arquitetura eliminou a própria necessidade de atualizar: o feed passou a ser corrigido sob demanda, no momento em que cada aplicativo o solicita. Sem agendador, sem token de acesso e sem aprovação diária — validado no YouTube Music no mesmo dia da implantação.
+4. **Áudio mixado no Cloudflare R2 (desde 29/12/2026).** Com o novo formato em quadros, o episódio final passou a ser mixado com abertura, vinhetas e encerramento fora da ferramenta de publicação, que só aceita no RSS o áudio gerado integralmente por ela. A estreia chegou ao feed da equipe só com a voz, enquanto WhatsApp, Spotify pessoal e backup já tinham a versão completa. A solução foi manter a versão só de voz como base publicada e hospedar o MP3 mixado em bucket privado do R2, com o Worker trocando o endereço do áudio no feed e servindo o arquivo com suporte a avançar e voltar. Mesmo endereço de feed, mesmos identificadores de episódio, nenhum aplicativo precisou assinar de novo — validado no Pocket Casts no dia da implantação.
 
 A lição registrada: quando uma etapa agendada é o ponto frágil, às vezes a melhor engenharia não é agendar com mais insistência, e sim redesenhar o fluxo para que a etapa deixe de existir.
 
@@ -171,7 +175,8 @@ Depois de um episódio de teste privado, avaliado e aprovado pelo criador, o pro
 | FFmpeg | Mixagem de abertura, vinhetas e encerramento e normalização de volume |
 | Pixabay Music | Faixas da identidade sonora selecionadas pelo criador |
 | Muse Podcast Hosting | Hospedagem pública dos MP3 e feed nativo |
-| Cloudflare Workers | Feed RSS corrigido ao vivo (`worker.js`) |
+| Cloudflare Workers | Feed RSS corrigido ao vivo e entrega do áudio mixado (`worker.js`) |
+| Cloudflare R2 | Bucket privado com os MP3 mixados e o manifesto de episódios |
 | JavaScript | Código do Worker |
 | Python | Geração do feed legado (`atualizar_feed.py`) |
 | GitHub | Repositório do projeto, capa e feed legado |
