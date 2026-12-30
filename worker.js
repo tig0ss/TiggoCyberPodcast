@@ -210,9 +210,20 @@ async function tratarUpload(request, env, caminho) {
   if (request.method !== "PUT") {
     return new Response("método não permitido", { status: 405 });
   }
+  // Trava de tamanho: episódio tem ~20 MB e o manifesto, poucos KB.
+  // Limita o estrago se o segredo de upload um dia vazar.
+  const limite = key === "manifest.json" ? 1024 * 1024 : 40 * 1024 * 1024;
+  const declarado = Number(request.headers.get("Content-Length") || 0);
+  if (declarado > limite) {
+    return new Response("arquivo grande demais", { status: 413 });
+  }
+  const corpo = await request.arrayBuffer();
+  if (corpo.byteLength > limite) {
+    return new Response("arquivo grande demais", { status: 413 });
+  }
   const contentType =
     key === "manifest.json" ? "application/json" : "audio/mpeg";
-  const gravado = await env.AUDIO.put(key, request.body, {
+  const gravado = await env.AUDIO.put(key, corpo, {
     httpMetadata: { contentType },
   });
   return Response.json(
