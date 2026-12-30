@@ -6,13 +6,13 @@ O projeto nasceu com o objetivo de demonstrar, na prática, como agentes de inte
 
 ## 🎙️ Sobre o podcast
 
-Novos episódios são produzidos diariamente às **7h**, no horário de Brasília, incluindo finais de semana e feriados, para estarem disponíveis para consumo às **8h**. Desde **29 de dezembro de 2026**, o programa segue um novo formato editorial, com duração de **20 a 25 minutos** por episódio, já incluindo abertura, vinhetas e encerramento.
+Novos episódios são produzidos de **segunda a sexta-feira** às **7h**, no horário de Brasília, para estarem disponíveis para consumo às **8h**. A edição de segunda-feira cobre também o fim de semana. Desde **29 de dezembro de 2026**, o programa segue um novo formato editorial, com duração de **20 a 25 minutos** por episódio, já incluindo abertura, vinhetas e encerramento.
 
 O objetivo é manter profundidade prática para profissionais de cibersegurança e segurança da informação, traduzindo termos muito técnicos de forma natural e destacando o impacto de negócio, o risco operacional e as decisões relevantes para gestores e executivos, incluindo público C-level.
 
 ### Quadros do programa
 
-- **Cyber News (diário):** notícias e incidentes de cibersegurança no Brasil e no mundo. Cada item apresenta o que aconteceu, por que importa, qual é o impacto para o negócio e o que priorizar na prática.
+- **Cyber News (toda edição):** notícias e incidentes de cibersegurança no Brasil e no mundo. Cada item apresenta o que aconteceu, por que importa, qual é o impacto para o negócio e o que priorizar na prática.
 - **Cyber Flash (quando há destaque):** novidades relevantes de cibersegurança, como lançamentos, novas tecnologias, pesquisas, atualizações de mercado e tendências. O quadro só entra quando há uma novidade realmente relevante, sem forçar pauta.
 - **Cyber Drops (às quintas-feiras):** pílula rápida de conhecimento sobre uma disciplina de cibersegurança ou segurança da informação, com conceitos essenciais, boas práticas, métricas e decisões para gestores, além de incentivo ao aprofundamento no tema. As pautas seguem primeiro uma lista inicial de sugestões do criador; depois dela, novas sugestões são apresentadas às quartas-feiras para escolha, e, se não houver escolha até às 22h, o agente seleciona a pauta mais relevante para a quinta-feira.
 
@@ -162,7 +162,7 @@ A lição registrada: quando uma etapa agendada é o ponto frágil, às vezes a 
 
 ### Evolução editorial: novo formato em quadros (desde 29/12/2026)
 
-Depois de um episódio de teste privado, avaliado e aprovado pelo criador, o programa foi reestruturado em quadros — Cyber News diário, Cyber Flash quando há novidade de destaque e Cyber Drops às quintas-feiras — com duração de 20 a 25 minutos, identidade sonora própria e linguagem pensada tanto para profissionais técnicos quanto para executivos. A estreia do novo formato inclui uma breve explicação da reestruturação para os ouvintes.
+Depois de um episódio de teste privado, avaliado e aprovado pelo criador, o programa foi reestruturado em quadros — Cyber News em toda edição, Cyber Flash quando há novidade de destaque e Cyber Drops às quintas-feiras — com duração de 20 a 25 minutos, identidade sonora própria e linguagem pensada tanto para profissionais técnicos quanto para executivos. A estreia do novo formato inclui uma breve explicação da reestruturação para os ouvintes.
 
 ## 🛠️ Stack tecnológica
 
