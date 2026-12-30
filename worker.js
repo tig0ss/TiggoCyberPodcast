@@ -221,6 +221,23 @@ async function tratarUpload(request, env, caminho) {
   if (corpo.byteLength > limite) {
     return new Response("arquivo grande demais", { status: 413 });
   }
+  // Teto do bucket: o R2 não tem limite rígido de tamanho, então a rota
+  // de upload, única porta de escrita, recusa gravar se o total passar
+  // de 9,8 GB, abaixo da franquia gratuita de 10 GB. Sobrescrever uma
+  // chave existente não conta duas vezes.
+  const tetoBucket = 9.8 * 1024 * 1024 * 1024;
+  let totalAtual = 0;
+  let cursor;
+  do {
+    const pagina = await env.AUDIO.list({ cursor });
+    for (const objeto of pagina.objects) {
+      if (objeto.key !== key) totalAtual += objeto.size;
+    }
+    cursor = pagina.truncated ? pagina.cursor : undefined;
+  } while (cursor);
+  if (totalAtual + corpo.byteLength > tetoBucket) {
+    return new Response("teto do bucket atingido", { status: 507 });
+  }
   const contentType =
     key === "manifest.json" ? "application/json" : "audio/mpeg";
   const gravado = await env.AUDIO.put(key, corpo, {
